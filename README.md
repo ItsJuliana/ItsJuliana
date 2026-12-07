@@ -17,7 +17,6 @@ Here are some ideas to get you started:
 
 - :waxing_gibbous_moon: Cursando Sistemas de Informação. 
 - :first_quarter_moon: Aprendendo mais sobre IA, python e cibersegurança.
-- :first_quarter_moon: Trabalhando em um projeto de Web-development.
 - :new_moon: "Ad astra abyssosque!"
 
 ## Skills
